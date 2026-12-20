@@ -1,0 +1,6 @@
+Photos de l’exemple (fournies par le client). Pour les remplacer, gardez les mêmes noms :
+  annonce-<numéro>-1.jpg   (photo principale)
+  annonce-<numéro>-2.jpg
+  annonce-<numéro>-3.jpg
+Le numéro est l'id de l'annonce dans data.js (1, 2, 3…).
+Sans photo, le site affiche l'illustration d'exemple. Utilisez uniquement des photos dont vous avez le droit.
